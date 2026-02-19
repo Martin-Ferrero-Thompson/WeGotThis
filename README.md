@@ -1,46 +1,80 @@
-# Astro Starter Kit: Basics
+# WeGotThis
 
-```sh
-bun create astro@latest -- --template basics
+A timeline-based web application for documenting and displaying daily inspirations, prompts, and reflections throughout the year.
+
+## Features
+
+- **Interactive Timeline**: Horizontally scrollable timeline showing each day with content
+- **Date Navigation**: Jump to specific dates using week/month controls or scroll arrows
+- **Daily Content**: Each day can display:
+  - Inspirational quotes
+  - Writing prompts
+  - Personal reflections
+- **Responsive Design**: Works on desktop and mobile devices
+
+## Project Structure
+
 ```
-
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
-
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
 /
 ├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+│   └── images/           # Image assets (e.g., winter photos)
+├── src/
+│   ├── assets/           # SVG and other static assets
+│   ├── components/
+│   │   └── TimelineCard.astro    # Timeline day card component
+│   ├── data/
+│   │   └── inspiration.json      # Daily inspiration data
+│   ├── layouts/
+│   │   └── Layout.astro           # Base page layout
+│   ├── pages/
+│   │   └── index.astro            # Main timeline page
+│   ├── styles/
+│   │   └── global.css             # Global styles
+│   ├── types/
+│   │   └── inspiration.ts         # TypeScript type definitions
+│   └── utils/
+│       └── dateUtils.ts            # Date utility functions
+├── astro.config.mjs       # Astro configuration
+├── package.json           # Project dependencies
+└── tsconfig.json          # TypeScript configuration
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## Tech Stack
 
-## 🧞 Commands
+- **Astro** - Static site generator and web framework
+- **Tailwind CSS** - Utility-first CSS framework
+- **TypeScript** - Type-safe JavaScript
 
-All commands are run from the root of the project, from a terminal:
+## Getting Started
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `bun install`             | Installs dependencies                            |
-| `bun dev`             | Starts local dev server at `localhost:4321`      |
-| `bun build`           | Build your production site to `./dist/`          |
-| `bun preview`         | Preview your build locally, before deploying     |
-| `bun astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `bun astro -- --help` | Get help using the Astro CLI                     |
+```bash
+# Install dependencies
+bun install
 
-## 👀 Want to learn more?
+# Start development server
+bun dev
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+# Build for production
+bun build
+
+# Preview production build
+bun preview
+```
+
+## Adding Content
+
+Edit `src/data/inspiration.json` to add or modify daily content. Each entry should follow this format:
+
+```json
+{
+  "02-18": {
+    "quote": "Your inspirational quote here",
+    "prompt": "Writing prompt for the day",
+    "reflection": "Your reflection"
+  }
+}
+```
+
+## License
+
+MIT
