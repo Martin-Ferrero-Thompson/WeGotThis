@@ -1,0 +1,54 @@
+---
+import type { DailyInspiration } from '../types/inspiration';
+import { formatDateDisplay } from '../utils/dateUtils';
+
+interface Props {
+  inspiration: DailyInspiration;
+  dateStr: string;
+  isToday: boolean;
+  isActive: boolean;
+}
+
+const { inspiration, dateStr, isToday, isActive } = Astro.props as Props;
+---
+
+<div 
+  class={`timeline-day flex-shrink-0 transition-all duration-500 cursor-pointer ${isActive ? 'scale-100 z-10' : 'scale-90 opacity-60 hover:opacity-80'}`}
+  data-date={dateStr}
+  id={isToday ? 'today-card' : undefined}
+>
+  {/* Timeline Node */}
+  <div class="flex flex-col items-center mb-4">
+    <div class={`w-4 h-4 rounded-full border-4 transition-all duration-300 ${isActive ? 'bg-green-500 border-green-300 scale-125' : 'bg-white border-gray-300'}`}></div>
+    <div class="w-0.5 h-8 bg-gradient-to-b from-gray-300 to-transparent"></div>
+  </div>
+
+  {/* Card */}
+  <div class={`bg-white rounded-xl shadow-lg overflow-hidden transform transition-all duration-300 hover:shadow-2xl w-72 ${isActive ? 'ring-4 ring-green-400 ring-opacity-50' : ''}`}>
+    {/* Image */}
+    <div class="relative aspect-square bg-gray-100">
+      <img 
+        src={`/${inspiration.imagePath}`} 
+        alt={`Inspiration for ${formatDateDisplay(dateStr)}`}
+        class="w-full h-full object-contain"
+      />
+      {isToday && (
+        <span class="absolute top-2 right-2 text-xs bg-white/90 px-2 py-1 rounded-full font-semibold text-teal-700">TODAY</span>
+      )}
+    </div>
+
+    {/* Date Footer */}
+    <div class="px-4 py-3 bg-gradient-to-r from-emerald-500 to-teal-600 text-center">
+      <span class="text-white font-medium text-sm">{formatDateDisplay(dateStr)}</span>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll('.timeline-day').forEach(day => {
+    day.addEventListener('click', () => {
+      const date = day.getAttribute('data-date');
+      window.dispatchEvent(new CustomEvent('selectDate', { detail: { date } }));
+    });
+  });
+</script>

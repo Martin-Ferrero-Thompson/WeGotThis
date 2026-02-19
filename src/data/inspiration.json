@@ -1,0 +1,2230 @@
+{
+  "metadata": {
+    "description": "WeGotThis - Daily Sport Inspiration",
+    "seasons": {
+      "Winter": [
+        "12-01",
+        "02-29"
+      ],
+      "Spring": [
+        "03-01",
+        "05-31"
+      ],
+      "Summer": [
+        "06-01",
+        "08-31"
+      ],
+      "Autumn": [
+        "09-01",
+        "11-30"
+      ]
+    },
+    "totalDays": 366,
+    "lastUpdated": "2026-02-19",
+    "version": "1.0.0"
+  },
+  "Winter": {
+    "12-01": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-01.png"
+    },
+    "12-02": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-02.png"
+    },
+    "12-03": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-03.png"
+    },
+    "12-04": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-04.png"
+    },
+    "12-05": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-05.png"
+    },
+    "12-06": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-06.png"
+    },
+    "12-07": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-07.png"
+    },
+    "12-08": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-08.png"
+    },
+    "12-09": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-09.png"
+    },
+    "12-10": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-10.png"
+    },
+    "12-11": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-11.png"
+    },
+    "12-12": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-12.png"
+    },
+    "12-13": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-13.png"
+    },
+    "12-14": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-14.png"
+    },
+    "12-15": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-15.png"
+    },
+    "12-16": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-16.png"
+    },
+    "12-17": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-17.png"
+    },
+    "12-18": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-18.png"
+    },
+    "12-19": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-19.png"
+    },
+    "12-20": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-20.png"
+    },
+    "12-21": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-21.png"
+    },
+    "12-22": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-22.png"
+    },
+    "12-23": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-23.png"
+    },
+    "12-24": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-24.png"
+    },
+    "12-25": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-25.png"
+    },
+    "12-26": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-26.png"
+    },
+    "12-27": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-27.png"
+    },
+    "12-28": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-28.png"
+    },
+    "12-29": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-29.png"
+    },
+    "12-30": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-30.png"
+    },
+    "12-31": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/12-31.png"
+    },
+    "01-01": {
+      "quote": "The outdoors is where the mind unwinds and the soul thrives.",
+      "prompt": "Step outside today and breathe deeply. What feelings arise when you connect with nature?",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-02": {
+      "quote": "Step outside; the fresh air carries the promise of a new beginning.",
+      "prompt": "What is one intention you want to set for yourself this year? How can nature support you in achieving it?",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-03": {
+      "quote": "Nature does not hurry, yet everything is accomplished. – Lao Tzu",
+      "prompt": "Observe the stillness of a winter tree. What can it teach you about patience?",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-04": {
+      "quote": "Every step you take outside is a step closer to your true self.",
+      "prompt": "Go for a short walk today. What thoughts or emotions come up as you move?",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-05": {
+      "quote": "Let the wind carry your worries and the sun warm your dreams.",
+      "prompt": "Find a quiet outdoor spot. Let go of any stress with each exhale, and with each inhale, invite in positivity.",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-06": {
+      "quote": "Time spent among trees is never time wasted. – Katrina Mayer",
+      "prompt": "Recall a time when being in nature made you feel at peace.",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-07": {
+      "quote": "Breathe deeply; every inhale is nature's gift of life.",
+      "prompt": "Close your eyes and take five deep breaths. How does the air feel entering your lungs?",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-08": {
+      "quote": "The energy of the earth renews the energy within you.",
+      "prompt": "How do you feel after spending time outside?",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-09": {
+      "quote": "Feel the rhythm of the earth; it’s your natural heartbeat.",
+      "prompt": "Walk barefoot if possible. How does the ground feel beneath your feet?",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-10": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-11": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-12": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-13": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-14": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-15": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-16": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-17": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-18": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-19": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-20": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-21": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-22": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-23": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-24": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-25": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-26": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-27": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-28": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-29": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-30": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "01-31": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-01": {
+      "quote": "",
+      "prompt": "Where can you ease back slightly in your training today and still feel good about showing up?",
+      "reflection": "Today I choose steady over hard and calm over fast. I move at a pace where I can breathe easily and notice how my body responds without pressure.\n\nOn Strava this might look like an easy run, a relaxed ride, or even a walk that simply keeps the habit alive.\n\nI remind myself that winter training is about patience and trust. Every gentle session is part of the foundation, even if it does not look impressive on a graph.\n\nShowing up with kindness is how I keep moving forward.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-02": {
+      "quote": "",
+      "prompt": "As your training begins today, how can you work with your body rather than against it, especially when something feels slightly off?",
+      "reflection": "Today marks the start of focused preparation for my #RIDING4GBS Pyrenean Challenge, and I begin it with a small but persistent reminder from my knee. Nothing serious, just enough to ask for attention.\n\nI take this as an invitation to train with awareness.\n\nI notice how I warm up, how I pedal, how I respond when something does not feel perfect.\n\nProgress today is not about pushing through discomfort, but about building trust with my body.\n\nIf I can listen now, adjust now, and stay patient now,\n\nI give myself the best chance of being strong when the real mountains arrive. This journey is long, and how I start matters.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-03": {
+      "quote": "",
+      "prompt": "As you begin a new block of training, what intention are you setting beneath the miles and elevation?",
+      "reflection": "This is the first week of focused training for my #RIDING4GBS Pyrenean Challenge, and I remind myself that nothing needs to be rushed.\n\nToday is about showing up with purpose rather than power.\n\nI ride steady, keep the effort controlled, and pay attention to how my body responds as the work begins to stack again.\n\nI ask myself why this challenge matters to me and let that answer guide my pacing, my patience, and my mindset.\n\nThese early winter sessions may look modest on Strava, but I know they are laying the foundations for the long climbs and harder days that will come later.\n\nConsistency now is an act of trust in the journey ahead.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-04": {
+      "quote": "",
+      "prompt": "Where in your training could patience become part of your strength right now?",
+      "reflection": "This first week of focused training for my #RIDING4GBS Pyrenean Challenge asks more of my mindset than my legs.\n\nRecovery from my knee injury feels slow and frustrating, and some days it tests my belief more than my fitness.Today I remind myself that showing up carefully is still showing up.\n\nEasy spins, controlled efforts, and listening to early signals are all part of the work.\n\nI am not behind, I am rebuilding.\n\nEvery patient session is laying foundations for September, and I trust that this quieter phase is shaping the resilience I will need in the mountains.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-05": {
+      "quote": "",
+      "prompt": "As you move today, where can you choose patience over pressure in your training or recovery?",
+      "reflection": "This first focused week towards the #RIDING4GBS Pyrenean Challenge reminds me that real progress starts quietly.\n\nToday I pay close attention to my knee, to how it responds, and to the signals my body offers when I respect its limits. I am not chasing numbers right now.\n\nI am building resilience through smooth cadence, controlled effort, and deliberate recovery.\n\nEvery steady ride, every mindful decision, is part of preparing not just for the mountains ahead, but for longevity on the bike.\n\nI trust that patience today becomes strength by September.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-06": {
+      "quote": "",
+      "prompt": "What part of your current training or recovery requires patience, and how are you learning to trust that process?",
+      "reflection": "This first focused week toward my #RIDING4GBS Pyrenean Challenge reminds me that progress does not always look powerful or fast.\n\nMy knee rehab is teaching me to respect slower miles, careful strength work, and steady consistency.\n\nI am learning to listen more closely to my body and accept that resilience grows through repetition and restraint.\n\nEach session becomes less about proving fitness and more about building durability, trust, and long-term strength.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-07": {
+      "quote": "",
+      "prompt": "Where in your training, or your life, are you being asked to slow down so you can go further?",
+      "reflection": "This first focused week is not about proving anything. It’s about listening.\n\nThe rain has given me permission to ride gently, to choose rolling hills instead of ambition, to notice how my knees respond rather than forcing an outcome.\n\nToday I’m measuring success by how present I stay with my body, how calm my breathing feels, and how willing I am to trust the process.\n\nThe Pyrenees are still months away, and that’s exactly the point.\n\nRight now, resilience is built one quiet, honest ride at a time.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-08": {
+      "quote": "",
+      "prompt": "Where in your training or recovery could patience be your strongest performance tool this week?",
+      "reflection": "Week two of focused training for the #RIDING4GBS Pyrenean Challenge, and I can feel the rhythm starting to settle.\n\nMy knee has responded well to another solid week of rehabilitation, which gives me the confidence to gently increase the workload.\n\nThere is no rush.\n\nI am building something for September, not for today. Each session is about listening closely, respecting the signals, and trusting that consistency will do its work.\n\nStrength is returning, not through force, but through attention, restraint, and steady commitment.\n\nThis is how big challenges are met, quietly, one deliberate step at a time.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-09": {
+      "quote": "",
+      "prompt": "As your training begins to take shape, where can you practise patience while still moving forward?",
+      "reflection": "This is now the second week of focused training for my #RIDING4GBS Pyrenean Challenge in September, and I remind myself that progress right now is measured in small, deliberate steps.\n\nMy knee rehab continues to guide the pace as I gently increase the load, paying close attention to how my body responds rather than what the numbers say.\n\nToday’s ride is not about chasing fitness, it is about building confidence, reinforcing good habits, and trusting that consistency will carry me where intensity cannot yet.\n\nEvery controlled effort is an investment in the months ahead, and I am exactly where I need to be.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-10": {
+      "quote": "",
+      "prompt": "Where are you allowing patience to support your progress rather than rushing the outcome?",
+      "reflection": "Today I remind myself that this phase of training is about laying foundations, not chasing numbers.\n\nMy knee rehab still leads the way, and the wider mix of activities is helping me feel balanced and engaged rather than restricted.\n\nEvery controlled effort, every mindful session, is part of preparing for the Pyrenean Challenge later this year.\n\nI notice how my body responds when I respect its signals and work with it, not against it. This quieter work matters.\n\nThese steady days are shaping the strength and resilience I will rely on when the mountains arrive.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-11": {
+      "quote": "",
+      "prompt": "What small step have you taken recently that deserves recognition?",
+      "reflection": "Today I give myself credit for the small steps that are easy to overlook.\n\nThe careful rehab work, the added variety in my training, the sessions that feel modest but are done with intention.\n\nNone of this is flashy, but all of it counts.\n\nAs I prepare for the Pyrenean Challenge later this year, I remind myself that strength is being rebuilt quietly, just like fitness in winter.\n\nEach controlled movement, each patient choice, is a drop that adds up. I am not behind. I am exactly where this phase of the journey asks me to be.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-12": {
+      "quote": "",
+      "prompt": "What's driving your desire to keep pushing through Winter's challenges, and how can you tap into that motivation when it feels like the darkness outside is mirroring the doubts in your mind?",
+      "reflection": "I know what it's like to trudge out of bed on a cold, dark morning, wondering why I'm still doing this. But something always keeps me going.\n\nWhether it's the promise of longer days ahead or the quiet satisfaction of making progress when others might be tempted to quit.\n\nRight now, my focus is on building a solid foundation for spring training, and that means showing up, even if it feels like a struggle.\n\nIt's not about being perfect; it's about being consistent.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-13": {
+      "quote": "",
+      "prompt": "What small act of care for your body today will keep the flame lit for tomorrow's work?",
+      "reflection": "A lighter load and the heat of the sauna later. This is the Valentine's gift to your winter self.\n\nIn these short, cold days, progress isn't always measured in pace or power.\n\nSometimes it's measured in warmth, in listening, in the patience to let the foundation settle.\n\nThis is how you build a season that lasts.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-14": {
+      "quote": "",
+      "prompt": "What small act of care for your body today will keep the flame lit for tomorrow's work?",
+      "reflection": "A lighter load and the heat of the sauna later. This is the Valentine's gift to your winter self.\n\nIn these short, cold days, progress isn't always measured in pace or power.\n\nSometimes it's measured in warmth, in listening, in the patience to let the foundation settle.\n\nThis is how you build a season that lasts.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-15": {
+      "quote": "",
+      "prompt": "What small steps can you take today to build your foundation for spring, even when the going gets tough?",
+      "reflection": "I know it's easy to feel discouraged when my left knee starts to ache during winter training.\n\nBut I also know that every step I take, no matter how small, is building my mental toughness and consistency.\n\nToday, I'll focus on reducing the load on my legs and finding ways to stay motivated - whether it's indoor training or simply celebrating the tiny victories of making it through another cold, dark day.\n\nProgress may be slow, but I know I'm building something strong.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-16": {
+      "quote": "",
+      "prompt": "Where am I choosing comfort over growth, and what would the “long climb” look like today?",
+      "reflection": "Winter training is the long climb. It is steady, quiet, and often unseen. It is not about speed or applause. It is about building something deeper.\n\nToday I chose the road over the static bike. Not because it is easier, but because it is real.\n\nThe cold air, the wind resistance, the shifting terrain. That is the true climb. That is where strength becomes lived, not simulated.\n\nIf winter is where strength is forged, then today I do not hide indoors. I lean into the elements. I let the road test me. Somewhere between breath and gradient, I find the version of me that simply keeps going.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-17": {
+      "quote": "",
+      "prompt": "When motivation dips and the weather keeps you inside, what deeper reason keeps you showing up anyway?",
+      "reflection": "Mid-February and the weather still refuses to cooperate. The roads are cold and wet, the sky is heavy, and spring feels far away.\n\nSo today I am indoors and remind myself why this matters.\n\nEvery controlled interval, every steady effort on the trainer is a brick laid for my #RIDING4GBS Pyrenean Challenge in September.\n\nIt is not glamorous, and it is not the mountain air I crave, but this is where resilience is built. I am learning to value discipline over mood, consistency over excitement.\nWhen the Pyrenean climbs arrive, I want to know I earned them in these quiet winter sessions.",
+      "imagePath": "images/winter/coming-soon.png"
+    },
+    "02-18": {
+      "quote": "Winter miles build the quiet strength that carries me through the mountains ahead.",
+      "prompt": "How are the steady sessions you complete today preparing you for the bigger challenges waiting later this year?",
+      "reflection": "Today the weather feels kinder, so I extend the ride and settle into a steady rhythm.\n\nNo chasing numbers, no forcing the pace, just controlled, purposeful endurance.\n\nAs I continue preparing for my #RIDING4GBS Pyrenean Challenge in September, I remind myself that these February miles matter.\n\nThey may not feel dramatic, but they are building resilience, aerobic depth, and belief.\n\nI ask myself whether I am honouring the process as much as the goal.\n\nEvery consistent ride now is a promise I am keeping to the version of me who will face those mountains later this year.",
+      "imagePath": "images/winter/02-18.png"
+    },
+    "02-19": {
+      "quote": "Nature reminds us that stillness is not the same as stagnation.",
+      "prompt": "How can you use quiet moments for personal growth?",
+      "reflection": "Today I accept that stillness has a purpose.\n\nAfter yesterday’s battle against the elements, my body feels the cost, and instead of resisting that, I choose to respect it\n\nActive recovery becomes my quiet work. An easy spin, gentle movement, time to stretch, and space to breathe.\n\nI remind myself that growth does not only come from pushing hard into the wind. It also comes from knowing when to soften, when to allow the body to repair, and when to listen carefully.\n\nThese quieter moments are not lost training days. They are investments in longevity, resilience, and the strength I will need for the bigger rides ahead.",
+      "imagePath": "images/winter/02-19.png"
+    },
+    "02-20": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/02-20.png"
+    },
+    "02-21": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/02-21.png"
+    },
+    "02-22": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/02-22.png"
+    },
+    "02-23": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/02-23.png"
+    },
+    "02-24": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/02-24.png"
+    },
+    "02-25": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/02-25.png"
+    },
+    "02-26": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/02-26.png"
+    },
+    "02-27": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/02-27.png"
+    },
+    "02-28": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/02-28.png"
+    },
+    "02-29": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/winter/02-29.png"
+    }
+  },
+  "Spring": {
+    "03-01": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-01.png"
+    },
+    "03-02": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-02.png"
+    },
+    "03-03": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-03.png"
+    },
+    "03-04": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-04.png"
+    },
+    "03-05": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-05.png"
+    },
+    "03-06": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-06.png"
+    },
+    "03-07": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-07.png"
+    },
+    "03-08": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-08.png"
+    },
+    "03-09": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-09.png"
+    },
+    "03-10": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-10.png"
+    },
+    "03-11": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-11.png"
+    },
+    "03-12": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-12.png"
+    },
+    "03-13": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-13.png"
+    },
+    "03-14": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-14.png"
+    },
+    "03-15": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-15.png"
+    },
+    "03-16": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-16.png"
+    },
+    "03-17": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-17.png"
+    },
+    "03-18": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-18.png"
+    },
+    "03-19": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-19.png"
+    },
+    "03-20": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-20.png"
+    },
+    "03-21": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-21.png"
+    },
+    "03-22": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-22.png"
+    },
+    "03-23": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-23.png"
+    },
+    "03-24": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-24.png"
+    },
+    "03-25": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-25.png"
+    },
+    "03-26": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-26.png"
+    },
+    "03-27": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-27.png"
+    },
+    "03-28": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-28.png"
+    },
+    "03-29": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-29.png"
+    },
+    "03-30": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-30.png"
+    },
+    "03-31": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/03-31.png"
+    },
+    "04-01": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-01.png"
+    },
+    "04-02": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-02.png"
+    },
+    "04-03": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-03.png"
+    },
+    "04-04": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-04.png"
+    },
+    "04-05": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-05.png"
+    },
+    "04-06": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-06.png"
+    },
+    "04-07": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-07.png"
+    },
+    "04-08": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-08.png"
+    },
+    "04-09": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-09.png"
+    },
+    "04-10": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-10.png"
+    },
+    "04-11": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-11.png"
+    },
+    "04-12": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-12.png"
+    },
+    "04-13": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-13.png"
+    },
+    "04-14": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-14.png"
+    },
+    "04-15": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-15.png"
+    },
+    "04-16": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-16.png"
+    },
+    "04-17": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-17.png"
+    },
+    "04-18": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-18.png"
+    },
+    "04-19": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-19.png"
+    },
+    "04-20": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-20.png"
+    },
+    "04-21": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-21.png"
+    },
+    "04-22": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-22.png"
+    },
+    "04-23": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-23.png"
+    },
+    "04-24": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-24.png"
+    },
+    "04-25": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-25.png"
+    },
+    "04-26": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-26.png"
+    },
+    "04-27": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-27.png"
+    },
+    "04-28": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-28.png"
+    },
+    "04-29": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-29.png"
+    },
+    "04-30": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/04-30.png"
+    },
+    "05-01": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-01.png"
+    },
+    "05-02": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-02.png"
+    },
+    "05-03": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-03.png"
+    },
+    "05-04": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-04.png"
+    },
+    "05-05": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-05.png"
+    },
+    "05-06": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-06.png"
+    },
+    "05-07": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-07.png"
+    },
+    "05-08": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-08.png"
+    },
+    "05-09": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-09.png"
+    },
+    "05-10": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-10.png"
+    },
+    "05-11": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-11.png"
+    },
+    "05-12": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-12.png"
+    },
+    "05-13": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-13.png"
+    },
+    "05-14": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-14.png"
+    },
+    "05-15": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-15.png"
+    },
+    "05-16": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-16.png"
+    },
+    "05-17": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-17.png"
+    },
+    "05-18": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-18.png"
+    },
+    "05-19": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-19.png"
+    },
+    "05-20": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-20.png"
+    },
+    "05-21": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-21.png"
+    },
+    "05-22": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-22.png"
+    },
+    "05-23": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-23.png"
+    },
+    "05-24": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-24.png"
+    },
+    "05-25": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-25.png"
+    },
+    "05-26": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-26.png"
+    },
+    "05-27": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-27.png"
+    },
+    "05-28": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-28.png"
+    },
+    "05-29": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-29.png"
+    },
+    "05-30": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-30.png"
+    },
+    "05-31": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/spring/05-31.png"
+    }
+  },
+  "Summer": {
+    "06-01": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-01.png"
+    },
+    "06-02": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-02.png"
+    },
+    "06-03": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-03.png"
+    },
+    "06-04": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-04.png"
+    },
+    "06-05": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-05.png"
+    },
+    "06-06": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-06.png"
+    },
+    "06-07": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-07.png"
+    },
+    "06-08": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-08.png"
+    },
+    "06-09": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-09.png"
+    },
+    "06-10": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-10.png"
+    },
+    "06-11": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-11.png"
+    },
+    "06-12": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-12.png"
+    },
+    "06-13": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-13.png"
+    },
+    "06-14": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-14.png"
+    },
+    "06-15": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-15.png"
+    },
+    "06-16": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-16.png"
+    },
+    "06-17": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-17.png"
+    },
+    "06-18": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-18.png"
+    },
+    "06-19": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-19.png"
+    },
+    "06-20": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-20.png"
+    },
+    "06-21": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-21.png"
+    },
+    "06-22": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-22.png"
+    },
+    "06-23": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-23.png"
+    },
+    "06-24": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-24.png"
+    },
+    "06-25": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-25.png"
+    },
+    "06-26": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-26.png"
+    },
+    "06-27": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-27.png"
+    },
+    "06-28": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-28.png"
+    },
+    "06-29": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-29.png"
+    },
+    "06-30": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/06-30.png"
+    },
+    "07-01": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-01.png"
+    },
+    "07-02": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-02.png"
+    },
+    "07-03": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-03.png"
+    },
+    "07-04": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-04.png"
+    },
+    "07-05": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-05.png"
+    },
+    "07-06": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-06.png"
+    },
+    "07-07": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-07.png"
+    },
+    "07-08": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-08.png"
+    },
+    "07-09": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-09.png"
+    },
+    "07-10": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-10.png"
+    },
+    "07-11": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-11.png"
+    },
+    "07-12": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-12.png"
+    },
+    "07-13": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-13.png"
+    },
+    "07-14": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-14.png"
+    },
+    "07-15": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-15.png"
+    },
+    "07-16": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-16.png"
+    },
+    "07-17": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-17.png"
+    },
+    "07-18": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-18.png"
+    },
+    "07-19": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-19.png"
+    },
+    "07-20": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-20.png"
+    },
+    "07-21": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-21.png"
+    },
+    "07-22": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-22.png"
+    },
+    "07-23": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-23.png"
+    },
+    "07-24": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-24.png"
+    },
+    "07-25": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-25.png"
+    },
+    "07-26": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-26.png"
+    },
+    "07-27": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-27.png"
+    },
+    "07-28": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-28.png"
+    },
+    "07-29": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-29.png"
+    },
+    "07-30": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-30.png"
+    },
+    "07-31": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/07-31.png"
+    },
+    "08-01": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-01.png"
+    },
+    "08-02": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-02.png"
+    },
+    "08-03": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-03.png"
+    },
+    "08-04": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-04.png"
+    },
+    "08-05": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-05.png"
+    },
+    "08-06": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-06.png"
+    },
+    "08-07": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-07.png"
+    },
+    "08-08": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-08.png"
+    },
+    "08-09": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-09.png"
+    },
+    "08-10": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-10.png"
+    },
+    "08-11": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-11.png"
+    },
+    "08-12": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-12.png"
+    },
+    "08-13": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-13.png"
+    },
+    "08-14": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-14.png"
+    },
+    "08-15": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-15.png"
+    },
+    "08-16": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-16.png"
+    },
+    "08-17": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-17.png"
+    },
+    "08-18": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-18.png"
+    },
+    "08-19": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-19.png"
+    },
+    "08-20": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-20.png"
+    },
+    "08-21": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-21.png"
+    },
+    "08-22": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-22.png"
+    },
+    "08-23": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-23.png"
+    },
+    "08-24": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-24.png"
+    },
+    "08-25": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-25.png"
+    },
+    "08-26": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-26.png"
+    },
+    "08-27": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-27.png"
+    },
+    "08-28": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-28.png"
+    },
+    "08-29": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-29.png"
+    },
+    "08-30": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-30.png"
+    },
+    "08-31": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/summer/08-31.png"
+    }
+  },
+  "Autumn": {
+    "09-01": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-01.png"
+    },
+    "09-02": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-02.png"
+    },
+    "09-03": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-03.png"
+    },
+    "09-04": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-04.png"
+    },
+    "09-05": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-05.png"
+    },
+    "09-06": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-06.png"
+    },
+    "09-07": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-07.png"
+    },
+    "09-08": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-08.png"
+    },
+    "09-09": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-09.png"
+    },
+    "09-10": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-10.png"
+    },
+    "09-11": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-11.png"
+    },
+    "09-12": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-12.png"
+    },
+    "09-13": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-13.png"
+    },
+    "09-14": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-14.png"
+    },
+    "09-15": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-15.png"
+    },
+    "09-16": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-16.png"
+    },
+    "09-17": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-17.png"
+    },
+    "09-18": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-18.png"
+    },
+    "09-19": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-19.png"
+    },
+    "09-20": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-20.png"
+    },
+    "09-21": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-21.png"
+    },
+    "09-22": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-22.png"
+    },
+    "09-23": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-23.png"
+    },
+    "09-24": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-24.png"
+    },
+    "09-25": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-25.png"
+    },
+    "09-26": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-26.png"
+    },
+    "09-27": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-27.png"
+    },
+    "09-28": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-28.png"
+    },
+    "09-29": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-29.png"
+    },
+    "09-30": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/09-30.png"
+    },
+    "10-01": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-01.png"
+    },
+    "10-02": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-02.png"
+    },
+    "10-03": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-03.png"
+    },
+    "10-04": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-04.png"
+    },
+    "10-05": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-05.png"
+    },
+    "10-06": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-06.png"
+    },
+    "10-07": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-07.png"
+    },
+    "10-08": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-08.png"
+    },
+    "10-09": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-09.png"
+    },
+    "10-10": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-10.png"
+    },
+    "10-11": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-11.png"
+    },
+    "10-12": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-12.png"
+    },
+    "10-13": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-13.png"
+    },
+    "10-14": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-14.png"
+    },
+    "10-15": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-15.png"
+    },
+    "10-16": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-16.png"
+    },
+    "10-17": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-17.png"
+    },
+    "10-18": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-18.png"
+    },
+    "10-19": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-19.png"
+    },
+    "10-20": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-20.png"
+    },
+    "10-21": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-21.png"
+    },
+    "10-22": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-22.png"
+    },
+    "10-23": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-23.png"
+    },
+    "10-24": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-24.png"
+    },
+    "10-25": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-25.png"
+    },
+    "10-26": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-26.png"
+    },
+    "10-27": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-27.png"
+    },
+    "10-28": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-28.png"
+    },
+    "10-29": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-29.png"
+    },
+    "10-30": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-30.png"
+    },
+    "10-31": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/10-31.png"
+    },
+    "11-01": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-01.png"
+    },
+    "11-02": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-02.png"
+    },
+    "11-03": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-03.png"
+    },
+    "11-04": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-04.png"
+    },
+    "11-05": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-05.png"
+    },
+    "11-06": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-06.png"
+    },
+    "11-07": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-07.png"
+    },
+    "11-08": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-08.png"
+    },
+    "11-09": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-09.png"
+    },
+    "11-10": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-10.png"
+    },
+    "11-11": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-11.png"
+    },
+    "11-12": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-12.png"
+    },
+    "11-13": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-13.png"
+    },
+    "11-14": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-14.png"
+    },
+    "11-15": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-15.png"
+    },
+    "11-16": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-16.png"
+    },
+    "11-17": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-17.png"
+    },
+    "11-18": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-18.png"
+    },
+    "11-19": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-19.png"
+    },
+    "11-20": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-20.png"
+    },
+    "11-21": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-21.png"
+    },
+    "11-22": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-22.png"
+    },
+    "11-23": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-23.png"
+    },
+    "11-24": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-24.png"
+    },
+    "11-25": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-25.png"
+    },
+    "11-26": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-26.png"
+    },
+    "11-27": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-27.png"
+    },
+    "11-28": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-28.png"
+    },
+    "11-29": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-29.png"
+    },
+    "11-30": {
+      "quote": "",
+      "prompt": "",
+      "reflection": "",
+      "imagePath": "images/autumn/11-30.png"
+    }
+  }
+}
